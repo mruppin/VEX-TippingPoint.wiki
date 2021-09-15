@@ -1,4 +1,4 @@
-# ## ### VEX motor port numbers
+VEX motor port numbers
 
 Front Left Motor is port 1
 Front Right motor is port 10
